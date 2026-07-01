@@ -1,0 +1,56 @@
+{
+  "updated": "2026-06-08T03:55:00+00:00",
+  "_note": "MOCK preview data so you can see the design. Real values overwrite this when you run scrape.py.",
+  "venues": [
+    {
+      "name": "Dolce Restobar", "place_id": "mock1",
+      "lat": 41.0534, "lng": -73.5387, "address": "207 Bedford St, Stamford",
+      "status": "packed", "status_label": "Packed", "score": 93, "is_live": true,
+      "live_info": "Busier than usual", "now_time": "11 PM", "last_seen": "2026-06-08T03:55:00+00:00",
+      "today_curve": [
+        {"time":"8 PM","score":38},{"time":"9 PM","score":60},{"time":"10 PM","score":80},
+        {"time":"11 PM","score":85,"live":93,"current":true},{"time":"12 AM","score":72},{"time":"1 AM","score":45}
+      ]
+    },
+    {
+      "name": "Tigin Irish Pub", "place_id": "mock2",
+      "lat": 41.0531, "lng": -73.5390, "address": "175 Bedford St, Stamford",
+      "status": "busy", "status_label": "Busy", "score": 74, "is_live": true,
+      "live_info": "A little less busy than usual", "now_time": "11 PM", "last_seen": "2026-06-08T03:55:00+00:00",
+      "today_curve": [
+        {"time":"8 PM","score":50},{"time":"9 PM","score":68},{"time":"10 PM","score":82},
+        {"time":"11 PM","score":80,"live":74,"current":true},{"time":"12 AM","score":60},{"time":"1 AM","score":30}
+      ]
+    },
+    {
+      "name": "The Ginger Man", "place_id": "mock3",
+      "lat": 41.0262, "lng": -73.6282, "address": "64 Greenwich Ave, Greenwich",
+      "status": "lively", "status_label": "Lively", "score": 52, "is_live": false,
+      "live_info": null, "now_time": "11 PM", "last_seen": "2026-06-08T03:40:00+00:00",
+      "today_curve": [
+        {"time":"8 PM","score":44},{"time":"9 PM","score":55},{"time":"10 PM","score":58},
+        {"time":"11 PM","score":52,"current":true},{"time":"12 AM","score":35},{"time":"1 AM","score":18}
+      ]
+    },
+    {
+      "name": "Greenwich Tavern", "place_id": "mock4",
+      "lat": 41.0299, "lng": -73.6280, "address": "1392 E Putnam Ave, Greenwich",
+      "status": "quiet", "status_label": "Quiet", "score": 24, "is_live": false,
+      "live_info": null, "now_time": "11 PM", "last_seen": "2026-06-08T03:40:00+00:00",
+      "today_curve": [
+        {"time":"8 PM","score":40},{"time":"9 PM","score":38},{"time":"10 PM","score":30},
+        {"time":"11 PM","score":24,"current":true},{"time":"12 AM","score":12},{"time":"1 AM","score":5}
+      ]
+    },
+    {
+      "name": "Capriccio Cafe", "place_id": "mock5",
+      "lat": 41.0530, "lng": -73.5395, "address": "Bedford St, Stamford",
+      "status": "dead", "status_label": "Dead", "score": 6, "is_live": true,
+      "live_info": "Less busy than usual", "now_time": "11 PM", "last_seen": "2026-06-08T03:55:00+00:00",
+      "today_curve": [
+        {"time":"8 PM","score":20},{"time":"9 PM","score":18},{"time":"10 PM","score":12},
+        {"time":"11 PM","score":10,"live":6,"current":true},{"time":"12 AM","score":4},{"time":"1 AM","score":0}
+      ]
+    }
+  ]
+}

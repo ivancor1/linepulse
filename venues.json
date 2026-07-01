@@ -1,0 +1,96 @@
+{
+  "_comment": "Seed list of Stamford/Greenwich CT nightlife. 'query' is used once by resolve.py to fetch place_id + real coords from Google via SerpAPI. After resolving, place_id/lat/lng/address get filled in automatically. Add or remove venues freely.",
+  "search_bias": "@41.0480,-73.5800,12z",
+  "venues": [
+    {
+      "name": "Tigin Irish Pub",
+      "query": "Tigin Irish Pub, 175 Bedford St, Stamford, CT",
+      "place_id": "ChIJx3jXZuihwokRu9QARUS0ofM",
+      "lat": 41.056429,
+      "lng": -73.53816499999999,
+      "address": "175 Bedford St, Stamford, CT 06901",
+      "google_title": "Tigin Irish Pub"
+    },
+    {
+      "name": "Dolce Restobar",
+      "query": "Dolce Restobar, Bedford St, Stamford, CT",
+      "place_id": "ChIJ6ele5YWnwokRQXs3qZk8D2A",
+      "lat": 41.146519,
+      "lng": -73.494075,
+      "address": "98 Elm St, New Canaan, CT 06840",
+      "google_title": "Dolce Italian Caf\u00e9"
+    },
+    {
+      "name": "Bradford's Grill & Tavern",
+      "query": "Bradford's Grill and Tavern, Stamford, CT",
+      "place_id": "ChIJWXoPfeihwokRZMyuGn2JQo8",
+      "lat": 41.0559006,
+      "lng": -73.53855159999999,
+      "address": "83 Bedford St, Stamford, CT 06901",
+      "google_title": "Bradford's Grill & Tavern"
+    },
+    {
+      "name": "The Palms Nightclub",
+      "query": "The Palms Nightclub, Stamford, CT",
+      "place_id": "ChIJd5n1UOahwokR6QIdPB4M8os",
+      "lat": 41.0535372,
+      "lng": -73.5397655,
+      "address": "129 Atlantic St, Stamford, CT 06901",
+      "google_title": "The Palms Night Club"
+    },
+    {
+      "name": "Tiernan's Bar",
+      "query": "Tiernan's Bar & Restaurant, Stamford, CT",
+      "place_id": "ChIJHYjiJeShwokReYNOovLFurQ",
+      "lat": 41.052828399999996,
+      "lng": -73.5421472,
+      "address": "187 Main St, Stamford, CT 06901",
+      "google_title": "Tiernan's Bar & Restaurant"
+    },
+    {
+      "name": "Capriccio Cafe",
+      "query": "Capriccio Cafe, Stamford, CT",
+      "place_id": "ChIJWQtAZ-ihwokRr2qblfK83fE",
+      "lat": 41.0565402,
+      "lng": -73.5379938,
+      "address": "189 Bedford St, Stamford, CT 06901",
+      "google_title": "Capriccio Kitchen & Bar"
+    },
+    {
+      "name": "Half Full Brewery",
+      "query": "Half Full Brewery, Stamford, CT",
+      "place_id": "ChIJWxFvUFCfwokRPJQWz-6JJ5A",
+      "lat": 41.0393836,
+      "lng": -73.5501506,
+      "address": "43 Homestead Ave, Stamford, CT 06902",
+      "google_title": "Half Full Brewery"
+    },
+    {
+      "name": "The Ginger Man",
+      "query": "The Ginger Man, 64 Greenwich Ave, Greenwich, CT",
+      "place_id": "ChIJhTInMUaYwokRXw9OspVSvLA",
+      "lat": 41.029824,
+      "lng": -73.62691199999999,
+      "address": "64 Greenwich Ave, Greenwich, CT 06830",
+      "google_title": "The Ginger Man"
+    },
+    {
+      "name": "Little Pub Greenwich",
+      "query": "Little Pub, Greenwich, CT",
+      "place_id": "ChIJgaEoVJCYwokR9-fZ6Jnt6kE",
+      "lat": 41.041377,
+      "lng": -73.59190889999999,
+      "address": "531 E Putnam Ave, Cos Cob, CT 06807",
+      "google_title": "Little Pub Greenwich"
+    },
+    {
+      "name": "Greenwich Tavern",
+      "query": "Greenwich Tavern, Greenwich, CT",
+      "place_id": "ChIJFd3Pa4QCdkgRQ4rTrFY4Mds",
+      "lat": 51.4798395,
+      "lng": -0.0071597,
+      "address": "1 King William Walk, London, SE10 9JH, United Kingdom",
+      "google_title": "Greenwich Tavern"
+    }
+  ]
+}

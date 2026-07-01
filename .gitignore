@@ -1,0 +1,11 @@
+# secrets & environment
+.env
+
+# python
+.venv/
+__pycache__/
+*.pyc
+
+# logs & os
+*.log
+.DS_Store

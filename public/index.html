@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>LinePulse — who's out right now</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>LINE<span>PULSE</span></h1>
+      <p class="tag">who's actually out right now — Stamford &amp; Greenwich</p>
+      <div class="controls">
+        <button id="sort-busy" class="seg active">Busiest</button>
+        <button id="sort-near" class="seg">Near me</button>
+        <span id="updated" class="updated"></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap" id="list">
+    <div class="empty" id="empty">Loading the night…</div>
+  </main>
+
+  <footer class="wrap">
+    <p>Passive readout from Google busyness. No check-ins, no logins. A LIVE tag
+       means Google is reporting a real-time crowd; otherwise it's the typical
+       level for this hour.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
